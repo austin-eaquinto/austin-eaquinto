@@ -10,25 +10,25 @@ I specialize in embedded systems and firmware development, but my heart is in de
 
 | Category | Tools |
 | :--- | :--- |
-| **Languages** | C#, Kotlin, Python, C, SQL |
-| **Embedded & Protocols** | STM32, I2C, SPI, UART |
-| **GUI Frameworks** | .NET MAUI, Jetpack Compose, Tkinter |
+| **Languages** | C/C++, C#, Kotlin, Python, SQL |
+| **Embedded & Protocols** | ESP32, STM32, I2C, SPI, UART |
+| **GUI Frameworks** | .NET MAUI & Blazor, Jetpack Compose, Tkinter, Godot |
 | **Databases** | MySQL |
-| **Development Tools** | Visual Studio, VS Code, IntelliJ IDEA, Android Studio, Git, Debugging Tools |
+| **Development Tools** | Visual Studio, VS Code, Android Studio, Git, Debugging Tools |
 
 ---
 
 ## Currently Working On
 
-**Road Trip Weather Checker:** Developing a native mobile application designed to enhance road trip safety by mapping real-time weather forecasts to specific driving waypoints. My goal is to master the Android ecosystem by building a responsive, location-aware tool that prioritizes user experience and data accuracy.
+**Handheld Text Digitizer:** Developing an embedded firmware application utilizing the ESP-IDF framework to capture and process physical input into digital text. This project focuses on low-level hardware integration, optimization, and creating an accessible user interface on a portable form factor.
 
-* **Learning:** While I have some experience in these areas, this project serves as my primary initiative for native mobile development, utilizing the modern Kotlin tech stack:
+* **Learning:** This initiative serves as a deep dive into bare-metal control and robust firmware architecture:
 
-  - Native Android Proficiency: This is an immersion into the Android SDK, focusing on managing complex Activity lifecycles and utilizing Kotlin Coroutines for seamless, non-blocking asynchronous operations.
+  - Hardware Interrupts & Peripherals: Mastering low-level touchscreen integration and display drivers by managing precise SPI communication and interrupt service routines (ISRs).
 
-  - API Integration & State: Gaining experience in architecting robust networking layers to aggregate data from multiple external sources, like APIs, while maintaining a responsive, glitch-free user interface.
+  - Power & Resource Management: Optimizing code memory footprint and power consumption states for battery-powered, standalone microcontroller operation.
 
-  - Modern Mobile Architecture: Reinforcing my knowledge of the Model-View-ViewModel pattern to ensure a strict separation of concerns between the navigation logic and the UI, making the application scalable and testable.
+  - User-Centric Firmware: Architecting state machines that bridge immediate physical hardware responses with smooth, predictable UI changes.
 
 ## Recently Completed
 
@@ -39,18 +39,18 @@ I specialize in embedded systems and firmware development, but my heart is in de
 
   - Bridging Stacks: Gained experience in architecting an application that effectively interfaces high-level GUI design with the fundamental low-level concepts it is designed to teach.
 
-  - Clean Code in C#: Applied established clean code, testing, and dependency injection principles within the C# ecosystem to ensure the entire educational platform is as robust and maintainable as the embedded code it teaches.
+  - Clean Code in C#: Applied established clean code, testing, and dependency injection principles within the .NET ecosystem to ensure the entire platform is as robust and maintainable as the embedded code it teaches.
  
 ## Looking For
-I am actively pursuing Software Engineering Internship opportunities for Winter, Spring, or Summer 2026. I am keenly interested in roles that intersect my passions:
+I graduate July 23, 2026 and am actively pursuing Embedded Systems and Software Engineering job opportunities. I am keenly interested in roles that intersect my passions:
 
-  - **Cross-Platform GUIs:** Applying my skills in .NET MAUI and C# to build intuitive user-facing tools.
+  - **Embedded Systems & Firmware:** Writing clean, efficient C/C++ code for microcontrollers while respecting strict hardware constraints.
 
-  - **Mobile Development:** Focusing on native frameworks to harness speed and maintainability.
-
-  - **Embedded Systems/Firmware:** Working with low-level C/C++ on microcontrollers.
+  - **Mobile Development:** Focusing on native frameworks like Kotlin and Jetpack Compose to harness performance and maintainability.
 
   - **Educational Technology (EdTech):** Opportunities where I can contribute to projects that help people learn complex technical concepts.
+
+  - **Cross-Platform GUIs:** Applying my skills in .NET MAUI, C#, and modern UI patterns to build intuitive, user-facing development tools.
 
 I thrive in environments that prioritize clean code, unit testing, and robust design. I am eager to apply and grow my skills on a collaborative professional team!!
 
