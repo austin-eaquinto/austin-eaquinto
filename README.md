@@ -1,6 +1,6 @@
 # Hello there! I'm Austin Eaquinto.
 
-### I love to learn and I'm not afraid of failure.
+### I want to help people live a better quality of life.
 
 I specialize in embedded systems and firmware development, but my heart is in developing a good user experience. I love designing intuitive GUIs to make complex hardware and software accessible. My goals often focus on building educational tools and applications that help people learn, while maintaining a commitment to clean, well-documented, and maintainable code.
 
