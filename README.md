@@ -32,7 +32,7 @@ I specialize in embedded systems and firmware development, but my heart is in de
 
 ## Recently Completed
 
-**Tiny Bytes Academy:** Ongoing. Developed the framework and introductory lessons for an interactive, GUI-driven platform to teach the fundamentals of binary and hexadecimal and their practical application in embedded C programming. My goal is to help new learners build a solid foundation by focusing on gamified learning, simulation code and intuitive visual examples.
+**Tiny Bytes Academy:** While "completed" for my senior project the work is ongoing. Developed the framework and introductory lessons for an interactive, GUI-driven platform to teach the fundamentals of binary and hexadecimal and their practical application in embedded C programming. My goal is to help new learners build a solid foundation by focusing on gamified learning, simulation code and intuitive visual examples.
 * **Learned:** This project served as a key personal development initiative, allowing me to dive into modern cross-platform development:
 
   - .NET MAUI Proficiency: Tiny Bytes Academy was my inaugural project with the .NET MAUI framework, having focused on implementing MVVM and XAML to ensure a separation of concerns between the educational logic and the user interface.
@@ -42,17 +42,15 @@ I specialize in embedded systems and firmware development, but my heart is in de
   - Clean Code in C#: Applied established clean code, testing, and dependency injection principles within the .NET ecosystem to ensure the entire platform is as robust and maintainable as the embedded code it teaches.
  
 ## Looking For
-I graduate July 23, 2026 and am actively pursuing Embedded Systems and Software Engineering job opportunities. I am keenly interested in roles that intersect my passions:
+I graduated in July 2026 and am actively pursuing Embedded Systems and Software Engineering job opportunities. I am keenly interested in roles that intersect my passions:
 
   - **Embedded Systems & Firmware:** Writing clean, efficient C/C++ code for microcontrollers while respecting strict hardware constraints.
-
-  - **Mobile Development:** Focusing on native frameworks like Kotlin and Jetpack Compose to harness performance and maintainability.
 
   - **Educational Technology (EdTech):** Opportunities where I can contribute to projects that help people learn complex technical concepts.
 
   - **Cross-Platform GUIs:** Applying my skills in .NET MAUI, C#, and modern UI patterns to build intuitive, user-facing development tools.
 
-I thrive in environments that prioritize clean code, unit testing, and robust design. I am eager to apply and grow my skills on a collaborative professional team!!
+I thrive in environments that prioritize clean code, unit testing, and robust design. I am eager to apply and grow my skills on a collaborative professional team!
 
 ---
 
